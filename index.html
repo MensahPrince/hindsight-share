@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Everything comes from this site, and nothing is sent anywhere. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex">
+<meta name="color-scheme" content="dark light">
+<meta property="og:title" content="A trade shared from Hindsight">
+<meta property="og:description" content="Open it to see the chart, the trade and the drawings.">
+<meta property="og:image" content="https://mensahprince.github.io/hindsight-share/icon.png">
+<title>Hindsight</title>
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <img src="icon.png" alt="" width="28" height="28">
+  <h1 id="title">Hindsight</h1>
+  <button id="theme" type="button">Light</button>
+  <a id="open" class="main" hidden>Open in Hindsight</a>
+</header>
+<p id="facts" hidden></p>
+<main>
+  <canvas id="chart" tabindex="0" role="img" aria-label="Price chart" hidden></canvas>
+  <div id="message" hidden></div>
+</main>
+<p id="missing" hidden></p>
+<p id="note" hidden></p>
+<footer id="about">Drag to move, scroll or pinch to zoom, double-click to see it all. Everything here came in the link; whoever made it could have put in anything.</footer>
+<noscript>This page needs JavaScript to draw the chart.</noscript>
+<script src="read.js"></script>
+<script src="view.js"></script>
+</body>
+</html>
